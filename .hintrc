@@ -1,0 +1,22 @@
+{
+  "extends": [
+    "development"
+  ],
+  "hints": {
+    "compat-api/css": [
+      "default",
+      {
+        "ignore": [
+          "backdrop-filter",
+          "border: 1px solid color-mix(in srgb, var(--bg-primary) 35%, transparent)",
+          "border-color: color-mix(in srgb, var(--bg-secondary) 45%, transparent)",
+          "outline: 3px solid color-mix(in srgb, var(--bg-primary) 70%, white)",
+          "border: 1px solid color-mix(in srgb, var(--bg-primary) 55%, transparent)"
+        ]
+      }
+    ],
+    "detect-css-reflows/composite": "off",
+    "detect-css-reflows/paint": "off",
+    "no-inline-styles": "off"
+  }
+}
