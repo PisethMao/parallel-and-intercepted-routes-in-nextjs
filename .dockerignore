@@ -1,0 +1,11 @@
+node_modules
+.next
+.git
+.github
+.gitignore
+.env*
+*.log
+coverage
+Dockerfile
+.dockerignore
+README.md
